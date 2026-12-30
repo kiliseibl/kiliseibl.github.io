@@ -1,166 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<title>SKILI | DJ & Producer</title>
+<title>SKILI | DJ &amp; Producer</title>
 <meta name="description" content="SKILI — DJ and music producer based in Vienna. Deep House, Tech, Afro House.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
-<header id="siteHeader">
-  <nav class="wrap">
-    <a href="#top" class="logo">SKILI</a>
-    <div class="navlinks">
-      <a href="#about">About</a>
-      <a href="#music">Music</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a href="#music" class="navcta">Listen now</a>
-  </nav>
+<header class="top">
+  <a class="home" href="#top" aria-label="SKILI"><svg viewBox="43 -14 3289 712" fill="currentColor" aria-hidden="true"><use href="#skili"/></svg></a>
+  <a href="#about">About</a>
+  <a href="#music">Music</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+  <a class="now" href="#music">Listen now</a>
 </header>
 
-<main id="top">
+<main>
+  <section class="open">
+    <canvas aria-hidden="true"></canvas>
+    <h1 aria-label="SKILI"><svg viewBox="43 -14 3289 712" fill="currentColor" aria-hidden="true"><path id="skili" d="M468 698Q379 698 302 688Q225 677 167 652Q109 626 76 580Q43 535 43 466Q43 464 43 460Q43 457 44 453H285Q284 457 284 460Q284 464 284 467Q284 497 304 513Q324 529 360 534Q396 540 443 540Q462 540 482 540Q503 539 522 536Q542 534 558 529Q573 524 582 516Q592 507 592 494Q592 476 570 466Q547 456 508 450Q470 445 422 440Q375 435 324 427Q273 419 226 404Q178 390 140 365Q101 340 78 301Q56 262 56 206Q56 146 88 104Q119 62 173 36Q227 10 297 -2Q367 -14 443 -14Q521 -14 590 -2Q658 9 710 34Q763 59 793 100Q823 140 823 198V210H584V206Q584 186 571 170Q558 155 529 146Q500 136 453 136Q405 136 373 142Q341 148 326 158Q310 169 310 181Q310 199 332 209Q355 219 394 224Q432 230 480 235Q527 240 578 248Q629 255 676 268Q724 282 762 306Q801 330 824 367Q846 404 846 458Q846 543 796 596Q747 649 662 674Q576 698 468 698ZM946 686V-2H1193V302L1526 -2H1832L1528 279L1840 686H1539L1346 427L1193 551V686ZM1924 686V-2H2171V686ZM2309 686V-2H2556V497H3002V686ZM3085 686V-2H3332V686Z"/></svg></h1>
+    <img class="shot" src="images/Skili01.png" width="754" height="922" alt="SKILI live">
+  </section>
 
-  <section class="hero">
-    <div class="hero-bg" id="heroBg">
-      <img src="images/Skili01.png" alt="SKILI live"
-     style="object-fit: cover; object-position: center 20%;">
-    </div>
-    <div class="hero-top">
-      <div class="hero-tag"></div>
-      </div>
-    </div>
-    <div class="hero-name">
-      <h1 data-reveal="fade">SKILI</h1>
-      <div class="row">
-        <div>
-          <p class="hero-note" data-reveal data-reveal-delay="3">Skili is available for DJ sets and for electronic performances with live musicians — including exclusive sets built entirely from his own music.</p>
-        </div>
-        <div class="hero-actions" data-reveal data-reveal-delay="2">
-          <a href="https://open.spotify.com/playlist/0SMSK5NwZ5hmBbcyMMRHcA?si=c1da56a9125845f3" target="_blank" class="btn-primary">
-            Listen to Skili
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a href="https://www.instagram.com/skilimusic/" target="_blank" class="btn-ghost">Instagram</a>
-        </div>
-      </div>
+  <section class="say">
+    <p>Skili is available for DJ sets and for electronic performances with live musicians — including exclusive sets built entirely from his own music.</p>
+    <p>
+      <a class="solid" href="https://open.spotify.com/playlist/0SMSK5NwZ5hmBbcyMMRHcA?si=c1da56a9125845f3">Listen to Skili</a>
+      <a class="line" href="https://www.instagram.com/skilimusic/">Instagram</a>
+    </p>
+  </section>
+
+  <p class="release"><span>New release</span> <span>Hiding (feat. LizAnn)</span></p>
+
+  <section class="photos" id="gallery">
+    <div class="head"><h2>Photos</h2></div>
+    <div class="wall">
+      <figure class="live">
+        <img src="images/SkiliLiveSet.png" width="1146" height="711" alt="SKILI live" loading="lazy">
+        <figcaption><b>Live Set</b> Eboran Galerie, 2024<br>Photo: Peter Kikl</figcaption>
+      </figure>
+      <figure class="studio">
+        <img src="images/SkiliStudio.png" width="744" height="1337" alt="SKILI Studio" loading="lazy">
+        <figcaption><b>Studio</b> Bingoboys Studios, 2026</figcaption>
+      </figure>
+      <figure class="decks">
+        <img src="images/Skili01.png" width="754" height="922" alt="SKILI live" loading="lazy">
+        <figcaption><b>Behind the decks</b> Sechser, Vienna, 2026</figcaption>
+      </figure>
     </div>
   </section>
 
-  <div class="marquee-strip">
-    <div class="marquee-track">
-      <span><b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn)</span>
-      <span><b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn) <b>NEW RELEASE</b> — Hiding (feat. LizAnn)</span>
-    </div>
-  </div>
-  <br>
-  <div style="width:100%;max-width:760px;margin:0 auto;container-type:inline-size"><style>.website-embed-8d857183bd75{display:block;width:100%;height:448px;border:0;background:transparent}@container (max-width:640px){.website-embed-8d857183bd75{height:444px}}@container (max-width:420px){.website-embed-8d857183bd75{height:444px}}@container (max-width:300px){.website-embed-8d857183bd75{height:444px}}</style><iframe class="website-embed-8d857183bd75" src="https://data.songstats.com/embeds/_v8KVsEOm0FqPMBZ7HlrCFWyQnR6Xvzt-MjROxJWvb7KfSBCuA99O30e_WRwRB3n7tYbxmC11XzgB4AdX0C-RuZp2HKtjp_r01NRsYEf5t-LwkjpEe61shUExkk_4Bn2yA2Yee-KxNOaH-dKrrcT0IOI72S0dVwVBhrMVdnSeUSh1sjV0CiZvwqwsjV-EuObaV3UBHThlNlihlGoPfdjKqinciUUrisWZnIRT8IZPfGMLYdAVwBF_uwD5v8NDwJkIq2BCO1dTvg0nHA1J9hNusgYhgloseYs47MfNNSznZIZ-66Te2j8oWeq80FZpM93PGztssoUVivQ5u9r8NY5Y0IcBHmzM7vA9-Hx4P29KEvk9k4ucLpNi1cUSYtteTZywQe415XY5T0rWXYIwkeThSLX4s0CVi_OkFU7w2t3hSkLHCaWOJXDTMAz3pCHrritFi9jNa5wjUlcdGjf618VFQbmgS9JuGoPzs2hatWGxUI0XwoVmWvABIY9_DUtvChWMxtHqyudOuQS0HEoBIk0WDZO2g-GIpn14FJowfbXh0dwv8F0jmBZGulblCuqk3AbVlFsw5g4Ig_BlNs7YbLSU4HkM46QdQ--hRlLazteqCLSS6G9--E1iT-V4ffUb7X8Org2vBgQ" title="Songstats statistics for Skili" width="100%" height="448" loading="lazy" style="border:0;background:transparent" referrerpolicy="origin" allowtransparency="true"></iframe><script>(()=>{const frame=document.currentScript.previousElementSibling;const origin=new URL(frame.src).origin;window.addEventListener("message",event=>{if(event.source===frame.contentWindow&&event.origin===origin&&event.data?.type==="website_embed_height"&&Number.isFinite(event.data.height)&&event.data.height>0)frame.style.height=event.data.height+"px"})})()</script></div>
-  <section class="moments" id="gallery">
-    <div class="wrap moments-head" data-reveal>
-      <div>
-        <p class="eyebrow">Gallery</p>
-        <h2>Photos</h2>
-      </div>
-    </div>
-    <div class="moments-track">
-      <div class="moment-card"><img src="images/Skili01.png" alt="SKILI live"><div class="moment-cap"><span>Behind the decks</span>Sechser, Vienna, 2026</div></div>
-      <div class="moment-card"><img src="images/SkiliLiveSet.png" alt="SKILI live"><div class="moment-cap"><span>Live Set</span>Eboran Galerie, 2024</div></div>
-      <div class="moment-card"><img src="images/SkiliStudio.png" alt="SKILI Studio"><div class="moment-cap"><span>Studio</span>Bingoboys Studios, 2026</div></div>
-      <div class="moment-card"><img src="images/Skili01.png" alt="SKILI live"><div class="moment-cap"><span>Behind the decks</span>Sechser, Vienna, 2026</div></div>
-      <div class="moment-card"><img src="images/SkiliLiveSet.png" alt="SKILI live"><div class="moment-cap"><span>Live Set</span>Eboran Galerie, 2024</div></div>
-      <div class="moment-card"><img src="images/SkiliStudio.png" alt="SKILI Studio"><div class="moment-cap"><span>Studio</span>Bingoboys Studios, 2026</div></div>
-      <div class="moment-card"><img src="images/Skili01.png" alt="SKILI live"><div class="moment-cap"><span>Behind the decks</span>Sechser, Vienna, 2026</div></div>
-      <div class="moment-card"><img src="images/SkiliLiveSet.png" alt="SKILI live"><div class="moment-cap"><span>Live Set</span>Eboran Galerie, 2024</div></div>
-      <div class="moment-card"><img src="images/SkiliStudio.png" alt="SKILI Studio"><div class="moment-cap"><span>Studio</span>Bingoboys Studios, 2026</div></div>
-      <div class="moment-card"><img src="images/Skili01.png" alt="SKILI live"><div class="moment-cap"><span>Behind the decks</span>Sechser, Vienna, 2026</div></div>
-      <div class="moment-card"><img src="images/SkiliLiveSet.png" alt="SKILI live"><div class="moment-cap"><span>Live Set</span>Eboran Galerie, 2024</div></div>
-      <div class="moment-card"><img src="images/SkiliStudio.png" alt="SKILI Studio"><div class="moment-cap"><span>Studio</span>Bingoboys Studios, 2026</div></div>
+  <section class="about" id="about">
+    <img src="images/SkiliDJFront.jpg" width="1919" height="2139" alt="SKILI in the studio" loading="lazy">
+    <div>
+      <h2>Melodic house music straight from Austria.</h2>
+      <p class="bio">Skili, originally from Tyrol, is a Vienna-based DJ and music producer with a background in piano, jazz, pop, rock and electronic music. After completing his studies in music production, he began focusing on developing his own sound and performing as a DJ. His music ranges from various styles of House to melodic electronic music, combining his production knowledge with innovative live sets. Skili has held residencies at renowned Vienna venues such as Babenberger Passage, Hannelore and Kleinod am Ring, and has performed at clubs including U4 and O-Klub. He has established himself within the Austrian DJ scene, sharing lineups with internationally acclaimed artists such as Sam Feldt, Alle Farben, Faul &amp; Wad, Eran Hersh, Vanco, Kurd Maverick and Divolly &amp; Markward.</p>
+      <p><a class="line" href="biography/">Read the full biography</a></p>
     </div>
   </section>
 
-  <section id="about" style="padding-top:60px;">
-    <div class="wrap about-grid">
-      <div class="about-photo" data-reveal>
-        <img src="https://skilimusic.com/images/SkiliDJFront.jpg" alt="SKILI in the studio">
-      </div>
-      <div class="about-text">
-        <p class="eyebrow" data-reveal>About</p>
-        <h2 data-reveal data-reveal-delay="1" style="margin-top:14px;font-size:clamp(28px,4vw,40px);">Melodic house music<br>straight from Austria.</h2>
-        <p data-reveal data-reveal-delay="2">Skili, originally from Tyrol, is a Vienna-based DJ and music producer with a background in piano, jazz, pop, rock and electronic music. After completing his studies in music production, he began focusing on developing his own sound and performing as a DJ.
-His music ranges from various styles of House to melodic electronic music, combining his production knowledge with innovative live sets. Skili has held residencies at renowned Vienna venues such as Babenberger Passage, Hannelore and Kleinod am Ring, and has performed at clubs including U4 and O-Klub.
-He has established himself within the Austrian DJ scene, sharing lineups with internationally acclaimed artists such as Sam Feldt, Alle Farben, Faul & Wad, Eran Hersh, Vanco, Kurd Maverick and Divolly & Markward.</p>
-        <p data-reveal data-reveal-delay="3"></p>
-        <div class="tag-row" data-reveal data-reveal-delay="4">
-        </div>
-        <a href="https://skilimusic.com/biography/" target="_blank" class="link-arrow" data-reveal data-reveal-delay="4">
-          Read the full biography
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+  <section class="music" id="music">
+    <div class="head"><h2>New release &amp; more</h2></div>
+    <div class="player">
+      <p>Skili Discography</p>
+      <div class="load" data-src="https://open.spotify.com/embed/playlist/0SMSK5NwZ5hmBbcyMMRHcA?utm_source=generator&amp;theme=0">
+        <button type="button">Load Spotify player</button>
+        <p>Loading the player sends data such as your IP address to Spotify, which may set cookies. <a href="https://www.spotify.com/legal/privacy-policy/">Spotify privacy policy</a></p>
       </div>
     </div>
   </section>
-
-  
-
-  <section id="music" style="background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
-    <div class="wrap">
-      <div class="music-head" data-reveal>
-        <div>
-          <p class="eyebrow">Music</p>
-          <h2 style="margin-top:14px;">New release & more</h2>
-        </div>
-      </div>
-      <div class="music-grid">
-        <div class="embed-card" data-reveal>
-          <div class="embed-label"><span>Skili Discography</span><span></span></div>
-          <iframe style="border-radius:4px" src="https://open.spotify.com/embed/playlist/0SMSK5NwZ5hmBbcyMMRHcA?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact-box" data-reveal>
-        <div>
-          <p class="eyebrow">Contact & booking</p>
-          <h2>Let's book<br>the next set.</h2>
-          <p>For bookings, collaborations or press inquiries, reach out via email or Instagram — replies usually within a few days.</p>
-        </div>
-        <div class="contact-list">
-          <div class="contact-row">
-            <span class="label">Email</span>
-            <a class="value" href="mailto:office@skilimusic.com">office@skilimusic.com</a>
-          </div>
-          <div class="contact-row">
-            <span class="label">Instagram</span>
-            <a class="value" href="https://www.instagram.com/skilimusic/" target="_blank">@skilimusic</a>
-          </div>
-          <div class="contact-row" style="border-bottom:none;">
-            <span class="label">Based in</span>
-            <span class="value">Vienna, Austria</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<footer class="wrap">
-  <p>© SKILI — all rights reserved</p>
-  <p>Designed & coded by Kilian Seibl</p>
-</footer>
+<div class="contact" id="contact">
+  <div class="head">
+    <h2>Let’s book the next set.</h2>
+    <p>For bookings, collaborations or press inquiries, reach out via email or Instagram — replies usually within a few days.</p>
+  </div>
+  <dl>
+    <div><dt>Email</dt><dd><a href="mailto:office@skilimusic.com">office@skilimusic.com</a></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/skilimusic/">@skilimusic</a></dd></div>
+    <div><dt>Based in</dt><dd>Vienna, Austria</dd></div>
+  </dl>
+  <footer class="foot"><p>© SKILI — all rights reserved</p><p><a href="impressum/">Impressum</a> <a href="datenschutz/">Datenschutz</a></p><p>Designed &amp; coded by Kilian Seibl</p></footer>
+</div>
 
-<script src="js/script.js"></script>
-
+<script>
+/* The Spotify player is only contacted after a click. */
+document.querySelector('.load button').addEventListener('click', e => {
+  const box = e.target.parentNode, f = document.createElement('iframe');
+  f.title = 'Skili Discography';
+  f.src = box.dataset.src;
+  f.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+  box.replaceWith(f);
+  f.focus();
+});
+</script>
+<script src="lines.js"></script>
 </body>
 </html>
